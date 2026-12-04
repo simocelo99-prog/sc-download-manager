@@ -29,6 +29,9 @@ jobs:
           # prove the decoded keystore is valid and holds our alias
           keytool -list -keystore sc-download-manager.keystore -storepass "${{ secrets.SC_DM_KEYSTORE_PASSWORD }}" -storetype PKCS12 -alias "${{ secrets.SC_DM_KEY_ALIAS }}"
 
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
       - name: Build release APK
         run: >
           ./gradlew assembleRelease
