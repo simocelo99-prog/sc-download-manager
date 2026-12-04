@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SC Download Manager</string>
+    <string name="version_line">Version %1$s • Free • No ads</string>
+
+    <string name="home_title">SC Download Manager</string>
+    <string name="home_subtitle">Watch and download from your sites in one place</string>
+
+    <string name="site_shahid">Shahid Mosalsalat</string>
+    <string name="site_shahid_desc">Movies and series — watch online inside the app</string>
+    <string name="site_hayya">Hayya Shoot</string>
+    <string name="site_hayya_desc">Live matches today — watch online inside the app</string>
+    <string name="open_site">Open site</string>
+
+    <string name="paste_title">Download with a direct link</string>
+    <string name="paste_hint">Paste a direct file link here…</string>
+    <string name="paste_note">Works only with direct file links the site itself provides, and with any download button shown inside the site while browsing.</string>
+    <string name="download">Download</string>
+    <string name="link_empty">Paste a link first</string>
+    <string name="invalid_link">Invalid link — it must start with http:// or https://</string>
+    <string name="download_started">Download started: %1$s</string>
+    <string name="download_failed">Could not start downloading %1$s</string>
+
+    <string name="my_downloads">My downloads</string>
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty">No downloads yet.\nDownload a file from inside a site or paste a direct link from the home screen.</string>
+    <string name="download_meta">%1$s</string>
+    <string name="status_downloading">Downloading… %1$d%%</string>
+    <string name="status_done">Done ✓</string>
+    <string name="status_failed">Download failed</string>
+    <string name="status_paused">Paused</string>
+    <string name="open">Open</string>
+    <string name="delete">Delete</string>
+    <string name="open_failed">This file cannot be opened</string>
+    <string name="refresh">Refresh</string>
+    <string name="back">Back</string>
+</resources>
