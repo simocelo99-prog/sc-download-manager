@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic is the DEFAULT language of this app (Arabic-first, RTL). -->
+<resources>
+    <string name="app_name">SC Download Manager</string>
+    <string name="version_line">الإصدار %1$s • مجاني • بدون إعلانات</string>
+
+    <string name="home_title">SC Download Manager</string>
+    <string name="home_subtitle">شاهد وحمّل من مواقعك في مكان واحد</string>
+
+    <string name="site_shahid">شاهد مسلسلات</string>
+    <string name="site_shahid_desc">أفلام ومسلسلات — مشاهدة أونلاين داخل التطبيق</string>
+    <string name="site_hayya">هيا شوت</string>
+    <string name="site_hayya_desc">بث مباشر مباريات اليوم — مشاهدة أونلاين داخل التطبيق</string>
+    <string name="open_site">فتح الموقع</string>
+
+    <string name="paste_title">تحميل برابط مباشر</string>
+    <string name="paste_hint">الصق رابط الملف المباشر هنا…</string>
+    <string name="paste_note">يعمل فقط مع روابط الملفات المباشرة التي يوفرها الموقع نفسه، وأي زر تحميل يظهر داخل الموقع أثناء التصفح.</string>
+    <string name="download">تحميل</string>
+    <string name="link_empty">الصق رابطًا أولاً</string>
+    <string name="invalid_link">الرابط غير صحيح — يجب أن يبدأ بـ http:// أو https://</string>
+    <string name="download_started">بدأ التحميل: %1$s</string>
+    <string name="download_failed">تعذّر بدء تحميل %1$s</string>
+
+    <string name="my_downloads">تنزيلاتي</string>
+    <string name="downloads_title">التنزيلات</string>
+    <string name="downloads_empty">لا توجد تنزيلات بعد.\nحمّل ملفًا من داخل الموقع أو الصق رابطًا مباشرًا من الرئيسية.</string>
+    <string name="download_meta">%1$s</string>
+    <string name="status_downloading">جارٍ التحميل… %1$d%%</string>
+    <string name="status_done">مكتمل ✓</string>
+    <string name="status_failed">فشل التحميل</string>
+    <string name="status_paused">متوقف مؤقتًا</string>
+    <string name="open">فتح</string>
+    <string name="delete">حذف</string>
+    <string name="open_failed">لا يمكن فتح هذا الملف</string>
+    <string name="refresh">تحديث</string>
+    <string name="back">رجوع</string>
+</resources>
